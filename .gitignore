@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Segredos e artefatos do scraper
+.env
+storage_state.json
+output/
+.deploy_auth.txt
+env.deploy.yaml
+
+# Gerados/artefatos
+*.csv
+.service_url.txt

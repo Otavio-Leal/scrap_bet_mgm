@@ -1,0 +1,10 @@
+.venv
+__pycache__
+*.pyc
+.git
+.env
+storage_state.json
+output/
+*.csv
+.claude
+README.md

@@ -1,0 +1,11 @@
+[project]
+name = "scrap-bet-mgm"
+version = "0.1.0"
+description = "Scraper do relatorio CPA Audit do portal BetMGM Affiliates, com cache em GCS e deploy no Cloud Run."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-cloud-storage>=2.18.2",
+    "playwright>=1.60.0",
+    "python-dotenv>=1.2.2",
+]
