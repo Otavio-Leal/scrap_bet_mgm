@@ -147,3 +147,4 @@ login; chama a API `/Earnings/cpaAuditReport` e achata a resposta. `server.py` e
 via HTTP com Basic Auth e cache em GCS. No Cloud Run o `/tmp` é o único FS gravável e some
 em cold start (cada instância nova reloga) — o cache no bucket é o que mantém os downloads
 rápidos. Mais detalhes técnicos em **CLAUDE.md**.
+# -scrap_bet_mgm
